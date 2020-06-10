@@ -1,1 +1,1 @@
-Welcome to the Python-Deep-Learning-Programming wiki!
+Welcome to the Python & Deep Learning Programming wiki!
