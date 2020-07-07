@@ -161,7 +161,7 @@ There are 3 clusters in the dataset(k=3 from elbow graph, so we have taken n_clu
 
 •Bar plot.
 
-Observations:
+**Observations:**
 
 r2 score represents how well the model fits the data. Here R2 score is 0.98 which is close to 1 which means the regression model fits observation good. R-squared is a relative measure of fit.
 RMSE is how close the observed data points are to the model's predicted values. RMSE is an absolute measure of fit. Lower values of RMSE indicate a better fit.
