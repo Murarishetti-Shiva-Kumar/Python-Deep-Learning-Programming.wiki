@@ -30,7 +30,7 @@ Description of the dataset
 ![image](https://user-images.githubusercontent.com/60225428/86728341-fcf29000-bff1-11ea-8ed6-f69e2c49fe08.png)
 ![image](https://user-images.githubusercontent.com/60225428/86728450-1693d780-bff2-11ea-8878-dc98c989c4e0.png)
 
-### 2)Apply K-means on the dataset in this [link](https://umkc.app.box.com/s/lwr3s70prbe3tdifzx6fblq7wqln54xq) and visualize the clusters using matplotlib or seaborn.
+### 2) Apply K-means on the dataset in this [link](https://umkc.app.box.com/s/lwr3s70prbe3tdifzx6fblq7wqln54xq) and visualize the clusters using matplotlib or seaborn.
 
 Description of the dataset:
 
@@ -73,7 +73,7 @@ This dataset has 12 columns and we want to predict “Temperature (C)” using o
 ![image](https://user-images.githubusercontent.com/60225428/86731306-016c7800-bff5-11ea-9598-3ffd945550b0.png)
 ![image](https://user-images.githubusercontent.com/60225428/86731373-147f4800-bff5-11ea-935f-21a3bf810392.png)
 
-### 4)Use the dataset in this link and apply classification on that.
+### 4) Use the dataset in this link and apply classification on that.
  
 Description of the dataset:
 
