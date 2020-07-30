@@ -47,8 +47,14 @@ Shiva Kumar Murarishetti | 31 | smpf4@mail.umkc.edu
 
 ![image](https://user-images.githubusercontent.com/60225428/88896811-fda4cd80-d20f-11ea-9271-e8755305eb74.png)
 ### a. Include Embedding layer in the design of your models and report if that leads to a better performance
-
+![image](https://user-images.githubusercontent.com/60225428/88898225-08f8f880-d212-11ea-855e-3af68df052df.png)
 ### b. Plot loss of the model and report if you see any overfitting problem
+![image](https://user-images.githubusercontent.com/60225428/88898288-1c0bc880-d212-11ea-9d69-6109c09ff43c.png)
+![image](https://user-images.githubusercontent.com/60225428/88898337-2f1e9880-d212-11ea-9282-30942d46147a.png)
+
+**We have seen the over fitting, to overcome overfitting we are using early stop method**
+
+![image](https://user-images.githubusercontent.com/60225428/88898521-760c8e00-d212-11ea-8c84-839e84b4e510.png)
 
 ### 3.	Implement image classification with CNN model, using one of the below datasets: 
 [10 monkey species](https://www.kaggle.com/slothkong/10-monkey-species)
