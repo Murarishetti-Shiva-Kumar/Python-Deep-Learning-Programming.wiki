@@ -54,7 +54,10 @@ Shiva Kumar Murarishetti | 31 | smpf4@mail.umkc.edu
 
 **We have seen the over fitting, to overcome overfitting we are using early stop method**
 
-![image](https://user-images.githubusercontent.com/60225428/88898521-760c8e00-d212-11ea-8c84-839e84b4e510.png)
+![image](https://user-images.githubusercontent.com/60225428/88937095-46c54380-d249-11ea-9e8d-92911ce24c9c.png)
+![image](https://user-images.githubusercontent.com/60225428/88937126-55abf600-d249-11ea-8359-f1f9cb0b6e7f.png)
+![image](https://user-images.githubusercontent.com/60225428/88937194-6eb4a700-d249-11ea-8a72-aac8b818d9f8.png)
+
 
 ### 3.	Implement image classification with CNN model, using one of the below datasets: 
 [10 monkey species](https://www.kaggle.com/slothkong/10-monkey-species)
