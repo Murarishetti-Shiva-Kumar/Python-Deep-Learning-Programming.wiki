@@ -36,7 +36,7 @@ Shiva Kumar Murarishetti | 31 | smpf4@mail.umkc.edu
 ![image](https://user-images.githubusercontent.com/60225428/88891849-79e7e280-d209-11ea-8c9d-ed308784859e.png)
 ![image](https://user-images.githubusercontent.com/60225428/88891889-8cfab280-d209-11ea-91f9-8aa80b665985.png)
 
-### 2.	Implement text classification on the 20news_group dataset using LSTM model.
+### 2.	Implement text classification on the 20news_group [dataset](https://umkc.app.box.com/s/qhtpjz7hdb8vdzmwscp7alvs6ilt0zf2) using LSTM model.
 * fetched 2 categories from 20news_group_data Dataset 
 * Created Feature matrix and target Matrix
 ![image](https://user-images.githubusercontent.com/60225428/88896652-c33b3080-d20f-11ea-83de-c42a8131091d.png)
